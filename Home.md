@@ -37,36 +37,34 @@ the functions:
 3.add polynom to polynom – run with itertor on the arraylist of the get polynom and add each monom to the this arraylist. in the end remove zero monoms and sort the array.
 4. add monom to polynom - the function run on itertor on the array list and check if the adding monom is with the same power of one of the monom in the list if yes the adding monom merge to the monom in the arraylist else the monom add to the list of monom.
 5. substract - function that get polynom and run eith itertor on the list of monom add a substract polynom from polynom. 
+6. isZero - function that check if the polynom  is zero 
+7. multiply - function multiply polymon in polynom 
+8. equals - check if two polynom are equals 
+9. removeSamePower – function check if there are 2 Monoms with the same power in this case she union between them. 
+10. root – function that compute a value x between two given x. with two conditions.
+11. copy – function that do a deep copy to new polynom  
+12. area – This function compute Riemann's Integral over this Polynom starting from x0, till x1 using eps size steps. 
+13. isPolynomStringValid – check if the polynom contains only valid character.  
+14. removeZZeroMonoms – function that in case thrae is zero monon is remove it from the polynom
 
-•	isZero - function that check if the polynom  is zero 
-•	multiply - function multiply polymon in polynom 
-•	equals - check if two polynom are equals 
-•	removeSamePower – function check if there are 2 Monoms with the same power in this case she union between them. 
-•	root – function that compute a value x between two given x. with two conditions.
-•	copy – function that do a deep copy to new polynom  
-•	area – This function compute Riemann's Integral over this Polynom starting from x0, till x1 using eps size steps. 
-•	isPolynomStringValid – check if the polynom contains only valid character.  
-•	removeZZeroMonoms – function that in case thrae is zero monon is remove it from the polynom
-
-ComplexFunction
+**ComplexFunction**
 complex function class represent function from the type: 
 •	Operation(function,function)
 This class contain the following functions:
-•	builder:
-•	defauly builder
-•	polynom-> ComplexFunction: None(function)
-•	function,function,string-> ComplexFunction: valueOfString(function, function)
-•	function, function, operation-> ComplexFunction: Operation(function, function)	
-•	function-> ComplexFunction: Operation(function, function)
-•	function: 
-•	f(x) - function calculate the value of y in a given x
-•	initFromString(String) - function that get Sring and build from him ComplexFunction
-•	copy() - copy the ComplexFunction
-•	calculate function - plas(function), mul(function), div(function), max(function), min(function), comp(function
-•	toSring() - return string of ComplexFunction
-•	equals(Object) - check if Object equals to ComplexFunction.
+builder:
+1. defauly builder: polynom-> ComplexFunction: None(function)
+2. function,function,string-> ComplexFunction: valueOfString(function, function)
+3. function, function, operation-> ComplexFunction: Operation(function, function)	
+4. function-> ComplexFunction: Operation(function, function)
+function: 
+1. f(x) - function calculate the value of y in a given x
+2. initFromString(String) - function that get Sring and build from him ComplexFunction
+3. copy() - copy the ComplexFunction 
+4. calculate function - plas(function), mul(function), div(function), max(function), min(function), comp(function
+5. toSring() - return string of ComplexFunction
+6. equals(Object) - check if Object equals to ComplexFunction.
 
-Function_GUI 
+**Function_GUI **
 Function_gui class represent geaf of function.
 function: 
 •	function from collection of arrayList that impement to arrayList of function: size(), isEmpty(), contains, Iterator(), toArray(), add(function), remove(object), containsAll(), addAll(function), removeAll(), retainAll(), clear().
