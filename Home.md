@@ -36,7 +36,7 @@ the functions:
 2. f - function itertor on the arrayList and send each monom to the function f of the monom and do sum of all the value.
 3.add polynom to polynom – run with itertor on the arraylist of the get polynom and add each monom to the this arraylist. in the end remove zero monoms and sort the array.
 4. add monom to polynom - the function run on itertor on the array list and check if the adding monom is with the same power of one of the monom in the list if yes the adding monom merge to the monom in the arraylist else the monom add to the list of monom.
-5. substract - function that substract polynom from polynom. 
+5. substract - function that get polynom and run eith itertor on the list of monom add a substract polynom from polynom. 
 
 •	isZero - function that check if the polynom  is zero 
 •	multiply - function multiply polymon in polynom 
